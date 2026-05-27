@@ -5,6 +5,7 @@ obj/
 # Optional IDE folders
 .vs/
 .vscode/
+.github/
 
 # User-specific
 *.user
